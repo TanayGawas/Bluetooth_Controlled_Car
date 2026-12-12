@@ -1,0 +1,25 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Local IDE & debugger settings
+.settings/
+.metadata/
+*.launch
+*.mxproject
+
+# Editor & OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+*~
